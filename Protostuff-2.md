@@ -1,8 +1,8 @@
 Ideas/TODOs for protostuff-2.0
-------------------------------
+==============================
 
 Support for protobuf "packed" fields
-=======================================
+------------------------------------
 
 Add full support (serialization/deserialization) for protobuf packed repeated fields.
 Documentation: https://developers.google.com/protocol-buffers/docs/encoding
@@ -26,7 +26,7 @@ In this case second method is a good place to put all packing logic.
 Original issue: https://github.com/protostuff/protostuff/issues/56
 
 Better support for unit testing
-===============================
+-------------------------------
 
 Do not use system properties for input/output behavior manipulation, as it greatly complicates testing.
 https://github.com/protostuff/protostuff/blob/45b620dfe482bb1a20640bd0a6dcfcbc128e74b5/protostuff-runtime/src/main/java/io/protostuff/runtime/RuntimeEnv.java
