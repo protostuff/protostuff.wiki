@@ -7,6 +7,7 @@ Java
 ----
 
 Q: Can we use Java 8?
+
 A: [No.](http://stackoverflow.com/questions/23318109/is-it-possible-to-use-java-8-for-android-development)
 
 Libraries
