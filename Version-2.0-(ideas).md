@@ -6,9 +6,9 @@ Protostuff 2 will use `proto3` as base syntax for proto files. `proto2` will not
 Java
 ----
 
-Q: Can we use Java 8?
+> Can we use Java 8?
 
-A: [No.](http://stackoverflow.com/questions/23318109/is-it-possible-to-use-java-8-for-android-development)
+[No.](http://stackoverflow.com/questions/23318109/is-it-possible-to-use-java-8-for-android-development)
 
 Libraries
 ---------
