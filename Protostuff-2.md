@@ -1,6 +1,22 @@
 Ideas/TODOs for protostuff-2.0
 ==============================
 
+New syntax
+----------
+
+Protostuff 2 will use `proto3` as base syntax for proto files. `proto2` will not be supported.
+
+Java
+----
+
+TODO: What java version can we use to be compatible with android?
+
+Libraries
+---------
+
+* ANTLR 4
+* StringTemplate 4
+
 Support for protobuf "packed" fields
 ------------------------------------
 
