@@ -1,6 +1,3 @@
-Ideas/TODOs for protostuff-2.0
-==============================
-
 New syntax
 ----------
 
