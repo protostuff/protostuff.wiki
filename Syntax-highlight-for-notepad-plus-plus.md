@@ -1,4 +1,4 @@
-This page describes how to enable syntah highlight for proto files in [notepad++](http://notepad-plus-plus.org/).
+This page describes how to enable syntah highlight for proto files in the [notepad++](http://notepad-plus-plus.org/).
 
 Save this as `npp-proto.xml` and import in the notepad++ (select menu Language -> User defined language, then click "Import...").
 
