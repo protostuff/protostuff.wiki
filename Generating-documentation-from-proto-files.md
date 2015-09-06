@@ -1,7 +1,8 @@
 Generate javadoc
 ----------------
 
-You can include comments that starts with triple slash (`///`) into generated code. In order to do this, custom code generator template should be used.
+You can include comments that starts with triple slash (`///`) into generated code. 
+In order to do this, custom code generator template should be used.
 
 All comment lines from proto are stored to `docs` field. Leading spaces are preserved. 
 This field can be used in a following way (StringTemplate v3):
